@@ -199,11 +199,6 @@ export default async function SearchPage({
                       <h2 className="font-display mt-3 text-lg font-semibold leading-snug text-[#1a1a1a] group-hover:opacity-80 sm:text-xl">{post.title}</h2>
                       <p className="mt-3 grow font-sans text-sm leading-relaxed text-[#1a1a1a]/68">{excerptFromPost(post)}</p>
                       <div className="mt-5 flex items-center justify-between border-t border-[#1a1a1a]/10 pt-4 font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-[#1a1a1a]/45">
-                        <time dateTime={post.publishedAt || post.updatedAt || undefined}>
-                          {post.publishedAt
-                            ? new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
-                            : 'Date TBC'}
-                        </time>
                         <span className="inline-flex items-center gap-1 text-[#1a1a1a]/55 transition group-hover:text-[#1a1a1a]">
                           View
                           <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={2} />

@@ -79,9 +79,6 @@ export function UpdatesArchiveClient({ posts }: { posts: SitePost[] }) {
                   {post.title}
                 </h2>
                 <div className="mt-5 flex flex-wrap items-center justify-center gap-3 font-sans text-sm text-[#1a1a1a]/55">
-                  <span className="border border-[#1a1a1a] bg-[#1a1a1a] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#f5f5f0]">
-                    {new Date(post.publishedAt || Date.now()).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}
-                  </span>
                   <span>by {post.authorName || 'Distribution desk'}</span>
                 </div>
                 <p className="mx-auto mt-8 max-w-3xl text-center font-sans text-lg leading-relaxed text-[#1a1a1a]/75">{excerpt(post.summary)}</p>
